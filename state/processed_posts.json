@@ -317,6 +317,7 @@
     "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%d9%87%d8%a7%db%8c-%d8%aa%d8%a7%d8%b3%db%8c%d8%b3%d8%a7%d8%aa-%d8%af%d8%b1-%d8%b7%d8%a8%d9%82%d8%a7%d8%aa-%d8%a8%d9%84%d9%88%da%a9-%d8%ac%d9%86/",
     "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%d9%87%d8%a7%db%8c-%d9%81%d8%a7%d8%b6%d9%84%d8%a7%d8%a8%d8%8c-%d9%88%d9%86%d8%aa%d8%8c-%d9%84%d9%88%d9%84%d9%87-%d9%87%d8%a7%db%8c-%d8%a2%d8%a8/",
     "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%d9%87%d8%a7%db%8c-%d9%81%d8%a7%d8%b6%d9%84%d8%a7%d8%a8-%d8%af%d8%b1-%d9%85%d8%ad%d9%88%d8%b7%d9%87-%d8%ba%d8%b1%d8%a8%db%8c-%d8%a8%d9%84%d9%88/",
+    "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%d9%87%d8%a7%db%8c-%d9%81%d8%a7%d8%b6%d9%84%d8%a7%d8%a8-%d9%85%d8%ad%d9%88%d8%b7%d9%87-%d8%a8%d9%84%d9%88%da%a9-%d8%b4%d9%85%d8%a7%d9%84%db%8c/",
     "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%da%a9%d8%b4%db%8c-%d8%a2%d8%aa%d8%b4-%d9%86%d8%b4%d8%a7%d9%86%db%8c-%d8%b2%db%8c%d8%b1-%d8%b3%d9%82%d9%81-%d9%87%d9%85%da%a9%d9%81-%d8%a8%d9%84/",
     "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%da%a9%d8%b4%db%8c-%d8%a2%d8%aa%d8%b4-%d9%86%d8%b4%d8%a7%d9%86%db%8c-%d8%b2%db%8c%d8%b1-%d8%b3%d9%82%d9%81-%d9%87%d9%85%da%a9%d9%81-%d8%a8-2/",
     "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%da%a9%d8%b4%db%8c-%d8%a2%d8%aa%d8%b4-%d9%86%d8%b4%d8%a7%d9%86%db%8c-%d8%b3%d9%82%d9%81-%d8%b7%d8%a8%d9%82%d9%87-%d9%87%d9%85%da%a9%d9%81-%d8%a8/",
@@ -777,14 +778,6 @@
     "https://hemmatco.com/9958-2/",
     "https://hemmatco.com/ewebsitehaaxtemp/"
   ],
-  "announced_posts": [
-    "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%d9%87%d8%a7%db%8c-%d9%81%d8%a7%d8%b6%d9%84%d8%a7%d8%a8-%d9%85%d8%ad%d9%88%d8%b7%d9%87-%d8%a8%d9%84%d9%88%da%a9-%d8%b4%d9%85%d8%a7%d9%84%db%8c/"
-  ],
-  "processed_images": {
-    "https://hemmatco.com/%d8%a7%d8%ac%d8%b1%d8%a7%db%8c-%d9%84%d9%88%d9%84%d9%87-%d9%87%d8%a7%db%8c-%d9%81%d8%a7%d8%b6%d9%84%d8%a7%d8%a8-%d9%85%d8%ad%d9%88%d8%b7%d9%87-%d8%a8%d9%84%d9%88%da%a9-%d8%b4%d9%85%d8%a7%d9%84%db%8c/": [
-      "https://hemmatco.com/wp-content/uploads/2026/12/29ffbad0-4bf5-418d-bebe-8ae0c86bfdf7.jpg",
-      "https://hemmatco.com/wp-content/uploads/2026/12/3c7d1883-936f-489b-9a4e-891ff9234260.jpg",
-      "https://hemmatco.com/wp-content/uploads/2026/12/76322159-b212-4196-b865-efbda283b265.jpg"
-    ]
-  }
+  "announced_posts": [],
+  "processed_images": {}
 }
